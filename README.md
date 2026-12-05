@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Hi, I'm Jatin Rohilla: CSE undergrad, Roblox game producer and world builder" width="100%">
+  <img src="assets/header.svg?v=2" alt="Hi, I'm Jatin Rohilla: CSE undergrad, Roblox game producer and world builder" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="3.5+ years on Roblox · 75M+ combined visits · 3 live Roblox games I own · B.Tech CSE at GGSIPU" width="100%">
+  <img src="assets/stats.svg?v=2" alt="3.5+ years on Roblox · 75M+ combined visits · 3 live Roblox games I own · B.Tech CSE at GGSIPU" width="100%">
 </p>
 
 ## 🧑‍💻 About me
@@ -33,7 +33,7 @@ const jatin = {
 ## 🎮 What's happening at the studio
 
 <p align="center">
-  <img src="assets/studio-log.svg" alt="Studio status: three live games, one on hold and two in development" width="100%">
+  <img src="assets/studio-log.svg?v=2" alt="Studio status: three live games, one on hold and two in development" width="100%">
 </p>
 
 | Game | Status | My role |
@@ -112,5 +112,5 @@ I'm open to Roblox building, project management and game production work, and I'
 - 💬 **Discord:** `neostudiox`
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Thanks for stopping by. Let's build something fun!" width="100%">
+  <img src="assets/footer.svg?v=2" alt="Thanks for stopping by. Let's build something fun!" width="100%">
 </p>
