@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="NeoStudiox status: Life on Land, Blades Knockout, Clean the Object and Launch a Ragdoll are live; Fright Shift and Deep Space Explorer are in development">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="NeoStudiox status: Blades Knockout, Clean the Object and Launch a Ragdoll are live; Life on Land is on hold; Fright Shift and Deep Space Explorer are in development">
   <style>
     .mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace}
     .ln{opacity:0;animation:ln 14s infinite}
@@ -21,7 +21,7 @@
     <g class="ln d0"><text x="24" y="70"><tspan fill="#4ade80">➜</tspan><tspan fill="#7dd3fc"> ~/games</tspan><tspan fill="#e6edf3"> neostudiox status --all</tspan></text></g>
     <g class="ln d1"><text x="24" y="104" fill="#8b949e">// fetching studio projects…</text></g>
 
-    <g class="ln d2"><text x="24" y="136" fill="#4ade80">✔ LIVE</text><text x="130" y="136" fill="#e6edf3">Life on Land 🌱</text><text x="470" y="136" fill="#8b949e">owner · lead project manager</text></g>
+    <g class="ln d2"><text x="24" y="136" fill="#94a3b8">⏸ HOLD</text><text x="130" y="136" fill="#e6edf3">Life on Land 🌱</text><text x="470" y="136" fill="#8b949e">owner · lead project manager</text></g>
     <g class="ln d3"><text x="24" y="164" fill="#4ade80">✔ LIVE</text><text x="130" y="164" fill="#e6edf3">Blades Knockout ⚔️</text><text x="470" y="164" fill="#8b949e">owner · lead project manager</text></g>
     <g class="ln d4"><text x="24" y="192" fill="#4ade80">✔ LIVE</text><text x="130" y="192" fill="#e6edf3">Clean the Object ☄️</text><text x="470" y="192" fill="#8b949e">owner · solo dev</text></g>
     <g class="ln d5"><text x="24" y="220" fill="#4ade80">✔ LIVE</text><text x="130" y="220" fill="#e6edf3">Launch a Ragdoll 💥</text><text x="470" y="220" fill="#8b949e">owner · producer</text></g>

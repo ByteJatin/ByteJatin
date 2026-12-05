@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="3.5+ years on Roblox · 75M+ combined visits · 4 live Roblox games I own · B.Tech CSE at GGSIPU" width="100%">
+  <img src="assets/stats.svg" alt="3.5+ years on Roblox · 75M+ combined visits · 3 live Roblox games I own · B.Tech CSE at GGSIPU" width="100%">
 </p>
 
 ## 🧑‍💻 About me
@@ -33,12 +33,12 @@ const jatin = {
 ## 🎮 What's happening at the studio
 
 <p align="center">
-  <img src="assets/studio-log.svg" alt="Studio status: four live games and two in development" width="100%">
+  <img src="assets/studio-log.svg" alt="Studio status: three live games, one on hold and two in development" width="100%">
 </p>
 
 | Game | Status | My role |
 | --- | --- | --- |
-| 🌱 **[Life on Land](https://www.roblox.com/games/107404216832650/Life-on-Land)** | ![Live](https://img.shields.io/badge/-LIVE-22c55e?style=flat-square) | Owner & Lead Project Manager |
+| 🌱 **[Life on Land](https://www.roblox.com/games/107404216832650/Life-on-Land)** | ![On hold](https://img.shields.io/badge/-ON_HOLD-64748b?style=flat-square) | Owner & Lead Project Manager |
 | ⚔️ **[Blades Knockout](https://www.roblox.com/games/71404096793115/Blades-Knockout)** | ![Beta](https://img.shields.io/badge/-LIVE_·_BETA-22c55e?style=flat-square) | Owner & Lead Project Manager |
 | ☄️ **[Clean the Object](https://www.roblox.com/games/78092808666668/Clean-the-Object)** | ![Live](https://img.shields.io/badge/-LIVE-22c55e?style=flat-square) | Owner & Solo Dev |
 | 💥 **[Launch a Ragdoll](https://www.roblox.com/games/87762225814450/Launch-a-Ragdoll)** | ![Live](https://img.shields.io/badge/-LIVE-22c55e?style=flat-square) | Owner & Producer |
