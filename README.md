@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://bytejatin.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-bytejatin.vercel.app-c084fc?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://jatinrohilla.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-jatinrohilla.is--a.dev-c084fc?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.roblox.com/users/5495416365/profile"><img src="https://img.shields.io/badge/Roblox-NeoStudiox-0ea5e9?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox profile"></a>
   <img src="https://img.shields.io/badge/Discord-neostudiox-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: neostudiox">
   <img src="https://komarev.com/ghpvc/?username=ByteJatin&style=for-the-badge&color=f472b6&label=Profile+views" alt="Profile views">
@@ -45,7 +45,7 @@ const jatin = {
 | 👻 **Fright Shift** | ![In development](https://img.shields.io/badge/-IN_DEVELOPMENT-f59e0b?style=flat-square) | Co-op horror-comedy, built from my own GDD |
 | 🚀 **Deep Space Explorer** | ![In development](https://img.shields.io/badge/-IN_DEVELOPMENT-f59e0b?style=flat-square) | Crew-based space exploration |
 
-My production work mixes planning with hands-on Roblox Studio work: sprints, task boards, playtests, terrain, lighting and level layout. The [Roblox portfolio](https://bytejatin.vercel.app/roblox.html) has environment collections, original build screenshots and commission details.
+My production work mixes planning with hands-on Roblox Studio work: sprints, task boards, playtests, terrain, lighting and level layout. The [Roblox portfolio](https://jatinrohilla.is-a.dev/roblox.html) has environment collections, original build screenshots and commission details.
 
 ## 📂 Selected repositories
 
@@ -55,7 +55,7 @@ My production work mixes planning with hands-on Roblox Studio work: sprints, tas
       <h3>🌐 <a href="https://github.com/ByteJatin/Portfolio">Portfolio</a></h3>
       My deployed portfolio, with separate CSE and Roblox pages, a build gallery and résumés.<br><br>
       <code>HTML</code> <code>CSS</code> <code>JS</code> <code>Vercel</code><br>
-      <a href="https://bytejatin.vercel.app/">▶ Visit the site</a>
+      <a href="https://jatinrohilla.is-a.dev/">▶ Visit the site</a>
     </td>
     <td width="33%" valign="top">
       <h3>🧠 <a href="https://github.com/ByteJatin/Smriti">Smriti</a></h3>
@@ -107,7 +107,7 @@ My production work mixes planning with hands-on Roblox Studio work: sprints, tas
 
 I'm open to Roblox building, project management and game production work, and I'm happy to learn and collaborate on technical projects too.
 
-- 🌐 **Portfolio:** [bytejatin.vercel.app](https://bytejatin.vercel.app/)
+- 🌐 **Portfolio:** [jatinrohilla.is-a.dev](https://jatinrohilla.is-a.dev/)
 - 🎮 **Roblox:** [NeoStudiox](https://www.roblox.com/users/5495416365/profile)
 - 💬 **Discord:** `neostudiox`
 
