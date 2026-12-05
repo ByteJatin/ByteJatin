@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="NeoStudiox status: Life on Land, Blades Knockout, Clean the Object and Launch a Ragdoll are live; Fright Shift and Deep Space Explorer are in development">
+  <style>
+    .mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace}
+    .ln{opacity:0;animation:ln 14s infinite}
+    @keyframes ln{0%{opacity:0;transform:translateX(-8px)}3%{opacity:1;transform:none}88%{opacity:1}93%,100%{opacity:0}}
+    .d0{animation-delay:0s}.d1{animation-delay:.9s}.d2{animation-delay:1.5s}.d3{animation-delay:2.1s}
+    .d4{animation-delay:2.7s}.d5{animation-delay:3.3s}.d6{animation-delay:3.9s}.d7{animation-delay:4.7s}.d8{animation-delay:5.4s}
+    .ln{animation-fill-mode:backwards}
+    .blink{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .bar{transform-box:fill-box;transform-origin:left;animation:bar 14s ease-out infinite;animation-delay:5.4s;animation-fill-mode:backwards}
+    @keyframes bar{0%{transform:scaleX(0)}20%,88%{transform:scaleX(1)}93%,100%{transform:scaleX(0)}}
+  </style>
+  <rect x="1" y="1" width="898" height="328" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="898" height="36" rx="14" fill="#161b22"/>
+  <rect x="1" y="24" width="898" height="13" fill="#161b22"/>
+  <circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="44" cy="19" r="6" fill="#ffbd2e"/><circle cx="64" cy="19" r="6" fill="#27c93f"/>
+  <text x="450" y="24" text-anchor="middle" class="mono" font-size="13" fill="#8b949e">neostudiox@workshop: ~/games</text>
+
+  <g class="mono" font-size="16">
+    <g class="ln d0"><text x="24" y="70"><tspan fill="#4ade80">➜</tspan><tspan fill="#7dd3fc"> ~/games</tspan><tspan fill="#e6edf3"> neostudiox status --all</tspan></text></g>
+    <g class="ln d1"><text x="24" y="104" fill="#8b949e">// fetching studio projects…</text></g>
+
+    <g class="ln d2"><text x="24" y="136" fill="#4ade80">✔ LIVE</text><text x="130" y="136" fill="#e6edf3">Life on Land 🌱</text><text x="470" y="136" fill="#8b949e">owner · lead project manager</text></g>
+    <g class="ln d3"><text x="24" y="164" fill="#4ade80">✔ LIVE</text><text x="130" y="164" fill="#e6edf3">Blades Knockout ⚔️</text><text x="470" y="164" fill="#8b949e">owner · lead project manager</text></g>
+    <g class="ln d4"><text x="24" y="192" fill="#4ade80">✔ LIVE</text><text x="130" y="192" fill="#e6edf3">Clean the Object ☄️</text><text x="470" y="192" fill="#8b949e">owner · solo dev</text></g>
+    <g class="ln d5"><text x="24" y="220" fill="#4ade80">✔ LIVE</text><text x="130" y="220" fill="#e6edf3">Launch a Ragdoll 💥</text><text x="470" y="220" fill="#8b949e">owner · producer</text></g>
+    <g class="ln d6"><text x="24" y="248" fill="#fbbf24">⚙ BUILD</text><text x="130" y="248" fill="#e6edf3">Fright Shift 👻</text><text x="470" y="248" fill="#8b949e">co-op horror-comedy</text></g>
+    <g class="ln d7"><text x="24" y="276" fill="#fbbf24">⚙ BUILD</text><text x="130" y="276" fill="#e6edf3">Deep Space Explorer 🚀</text><text x="470" y="276" fill="#8b949e">crew-based space exploration</text></g>
+    <g class="ln d8">
+      <text x="24" y="308"><tspan fill="#4ade80">➜</tspan><tspan fill="#c084fc"> next:</tspan><tspan fill="#e6edf3"> ship more worlds</tspan><tspan class="blink" fill="#e6edf3"> █</tspan></text>
+      <rect x="560" y="296" width="300" height="10" rx="5" fill="#21262d"/>
+      <rect class="bar" x="560" y="296" width="300" height="10" rx="5" fill="#c084fc"/>
+    </g>
+  </g>
+</svg>

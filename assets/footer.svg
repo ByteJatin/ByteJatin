@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" role="img" aria-label="Thanks for stopping by">
+  <style>
+    .sans{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .b{transform-box:fill-box;transform-origin:bottom;animation:hop 2.4s ease-in-out infinite}
+    @keyframes hop{0%,60%,100%{transform:translateY(0) scaleY(1)}20%{transform:translateY(-14px) scaleY(1.05)}35%{transform:translateY(0) scaleY(.9)}}
+    .b2{animation-delay:.15s}.b3{animation-delay:.3s}.b4{animation-delay:.45s}.b5{animation-delay:.6s}.b6{animation-delay:.75s}
+  </style>
+  <defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset=".5" stop-color="#c084fc"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+  <g>
+    <g class="b b1"><rect x="40" y="50" width="26" height="26" rx="5" fill="#7c3aed"/><circle cx="53" cy="48" r="6" fill="#a78bfa"/></g>
+    <g class="b b2"><rect x="74" y="50" width="26" height="26" rx="5" fill="#0ea5e9"/><circle cx="87" cy="48" r="6" fill="#38bdf8"/></g>
+    <g class="b b3"><rect x="108" y="50" width="26" height="26" rx="5" fill="#ec4899"/><circle cx="121" cy="48" r="6" fill="#f472b6"/></g>
+    <g class="b b4"><rect x="766" y="50" width="26" height="26" rx="5" fill="#22c55e"/><circle cx="779" cy="48" r="6" fill="#4ade80"/></g>
+    <g class="b b5"><rect x="800" y="50" width="26" height="26" rx="5" fill="#f59e0b"/><circle cx="813" cy="48" r="6" fill="#fbbf24"/></g>
+    <g class="b b6"><rect x="834" y="50" width="26" height="26" rx="5" fill="#7c3aed"/><circle cx="847" cy="48" r="6" fill="#a78bfa"/></g>
+  </g>
+  <text x="450" y="58" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="url(#t)">Thanks for stopping by. Let's build something fun!</text>
+</svg>
