@@ -68,20 +68,36 @@ My production work mixes planning with hands-on Roblox Studio work: sprints, tas
       <code>Python</code>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏛️ <a href="https://github.com/ByteJatin/Aicte-Nexus">AICTE Nexus</a></h3>
+      A six-screen grievance workspace with database migrations, demo data and a single-server launcher.<br><br>
+      <code>FastAPI</code> <code>SQLAlchemy</code> <code>JS</code><br>
+      <a href="https://aicte-nexus.vercel.app/">▶ Try the live demo</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🍔 <a href="https://github.com/ByteJatin/canteen-chaos">Canteen Chaos</a></h3>
+      My fork of <a href="https://github.com/bytemait/canteen-chaos">bytemait/canteen-chaos</a>, a web development debugging challenge for Byte Challenge '26.<br><br>
+      <code>JS</code> <code>Debugging</code>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔭 Next up</h3>
+      AI, machine learning and data models are next on my learning roadmap. Projects will land here as I build them.<br><br>
+      <code>Coming soon</code>
+    </td>
+  </tr>
 </table>
-
-**Practice:** [Canteen Chaos](https://github.com/ByteJatin/canteen-chaos) is my fork of [bytemait/canteen-chaos](https://github.com/bytemait/canteen-chaos), a web development debugging challenge for Byte Challenge '26.
 
 ## 🛠️ Toolbox
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,py,html,css,js,react,vite,git,github,vercel,blender,notion,vscode&perline=13" alt="C, Python, HTML, CSS, JavaScript, React, Vite, Git, GitHub, Vercel, Blender, Notion, VS Code"></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,py,html,css,js,react,vite,fastapi,git,github,vercel,blender,notion,vscode&perline=14" alt="C, Python, HTML, CSS, JavaScript, React, Vite, FastAPI, Git, GitHub, Vercel, Blender, Notion, VS Code"></a>
 </p>
 
 | Area | Current focus |
 | --- | --- |
 | 💻 **Programming fundamentals** | C, Python, data structures, algorithms and problem solving |
-| 🌐 **Web development** | HTML, CSS, JavaScript; learning React and Vite through projects |
+| 🌐 **Web development** | HTML, CSS, JavaScript; learning React, Vite and FastAPI through projects |
 | 🎮 **Game development** | Roblox Studio, Luau, Blender, terrain, lighting and world building |
 | 📋 **Production & collaboration** | Git, GitHub, Notion, Jira, Trello, sprint planning and playtesting |
 
