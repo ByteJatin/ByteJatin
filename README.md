@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg?v=2" alt="3.5+ years on Roblox · 75M+ combined visits · 3 live Roblox games I own · B.Tech CSE at GGSIPU" width="100%">
+  <img src="assets/stats.svg?v=2" alt="4+ years on Roblox · 75M+ combined visits · 3 live Roblox games I own · B.Tech CSE at GGSIPU" width="100%">
 </p>
 
 ## 🧑‍💻 About me
